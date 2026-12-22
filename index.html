@@ -1,16 +1,33 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,maximum-scale=5,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><title>Asif &amp; Mahek | Wedding Invitation</title><meta name="theme-color" content="#3d1020"></head><body>
 
-<div id="welcome-gate" role="dialog" aria-modal="true" aria-label="Welcome to the wedding invitation">
+<div id="welcome-gate" role="dialog" aria-modal="true" aria-label="Welcome to Asif and Mahek's wedding invitation">
   <div class="welcome-card">
-    <div class="welcome-ornament">✦</div>
+    <div class="welcome-ornament" aria-hidden="true">✧ ❖ ✧</div>
     <p class="welcome-bismillah" lang="ar" dir="rtl">بسم الله الرحمن الرحيم</p>
-    <p class="welcome-kicker">YOU ARE CORDIALLY INVITED TO</p>
+    <p class="welcome-kicker">WITH THE BLESSINGS OF ALLAH &amp; OUR FAMILIES</p>
+    <p class="welcome-intro">YOU ARE WARMLY INVITED TO CELEBRATE THE WEDDING OF</p>
     <h1>Asif <span>&amp;</span> Mahek</h1>
-    <p class="welcome-date">10 January 2027</p>
-    <p class="welcome-note">Join us in celebrating a beautiful beginning</p>
-    <button id="enter-invitation" type="button">Enter Invitation <span aria-hidden="true"> ♫</span></button>
-    <p class="welcome-hint">Tap once to open the invitation with music</p>
-    <div class="welcome-ornament">✦</div>
+    <p class="welcome-tagline">Two hearts • One beautiful beginning</p>
+    <div class="welcome-rule"><span>✦</span></div>
+    <div class="welcome-details">
+      <div class="welcome-detail">
+        <span class="welcome-label">NIKAH CEREMONY</span>
+        <strong>Sunday, 10 January 2027</strong>
+        <span>12:30 PM</span>
+        <span>Bhagvati Lawns, Kolhar</span>
+      </div>
+      <div class="welcome-divider" aria-hidden="true"></div>
+      <div class="welcome-detail">
+        <span class="welcome-label">RECEPTION</span>
+        <strong>Tuesday, 12 January 2027</strong>
+        <span>1:30 PM</span>
+        <span>Aasra Lawns, Kopargaon</span>
+      </div>
+    </div>
+    <p class="welcome-host">With love, <strong>Shaikh Family</strong></p>
+    <button id="enter-invitation" type="button">OPEN WEDDING INVITATION <span aria-hidden="true"> ♫</span></button>
+    <p class="welcome-hint">Tap to enter • Your invitation awaits</p>
+    <div class="welcome-ornament" aria-hidden="true">✧ ❖ ✧</div>
   </div>
 </div>
 
@@ -146,18 +163,29 @@ button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 @keyframes pulse{from{transform:scale(.9);opacity:.6}to{transform:scale(1.25);opacity:0}}
 @media (prefers-reduced-motion:reduce){.music[aria-pressed="true"]::after{animation:none}}
 
-#welcome-gate{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at top,#67233b 0%,#3d1020 58%,#230711 100%);color:#fdf5f1;text-align:center}
-#welcome-gate .welcome-card{width:min(100%,480px);padding:clamp(28px,7vw,54px) 22px;border:1px solid #d09a82;outline:1px solid rgba(240,200,178,.45);outline-offset:7px;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(0,0,0,.12));box-shadow:0 18px 60px rgba(0,0,0,.28)}
-#welcome-gate .welcome-ornament{color:#f0c8b2;font-size:22px;letter-spacing:.5em}
-#welcome-gate .welcome-bismillah{font-family:var(--font-ar);font-size:clamp(25px,7vw,34px);color:#f0c8b2;margin:20px 0}
-#welcome-gate .welcome-kicker{font-size:10px;letter-spacing:.24em;color:#f0c8b2}
-#welcome-gate h1{font-family:var(--font-display);font-size:clamp(48px,13vw,72px);font-weight:600;line-height:1.05;margin:16px 0;color:#fff5ef}
+#welcome-gate{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;overflow-y:auto;padding:clamp(18px,4vh,38px) 22px;background:radial-gradient(ellipse at 50% 8%,#702941 0%,#3d1020 52%,#210711 100%);color:#fdf5f1;text-align:center}
+#welcome-gate .welcome-card{position:relative;width:min(100%,520px);padding:clamp(24px,5vh,42px) clamp(18px,5vw,38px);border:1px solid #d09a82;outline:1px solid rgba(240,200,178,.4);outline-offset:6px;background:linear-gradient(145deg,rgba(255,255,255,.07),rgba(0,0,0,.17));box-shadow:0 20px 70px rgba(0,0,0,.35)}
+#welcome-gate .welcome-ornament{color:#f0c8b2;font-size:18px;letter-spacing:.45em}
+#welcome-gate .welcome-bismillah{font-family:var(--font-ar);font-size:clamp(25px,6vw,34px);color:#f0c8b2;margin:10px 0 14px}
+#welcome-gate .welcome-kicker{font-size:9px;line-height:1.6;letter-spacing:.17em;color:#f0c8b2}
+#welcome-gate .welcome-intro{font-size:10px;letter-spacing:.13em;color:#ecd5d0;margin:15px 0 5px}
+#welcome-gate h1{font-family:var(--font-display);font-size:clamp(48px,12vw,72px);font-weight:600;line-height:1.02;margin:4px 0;color:#fff5ef}
 #welcome-gate h1 span{color:#d09a82}
-#welcome-gate .welcome-date{font-family:var(--font-display);font-size:23px;color:#f0c8b2}
-#welcome-gate .welcome-note{font-size:13px;color:#ecd5d0;margin:12px 0 26px}
-#welcome-gate #enter-invitation{border:1px solid #f0c8b2;background:linear-gradient(135deg,#e3b49f,#bd806d);color:#32101d;padding:14px 28px;min-height:50px;border-radius:2px;font:600 13px var(--font-body);letter-spacing:.08em;cursor:pointer;touch-action:manipulation}
+#welcome-gate .welcome-tagline{font-family:var(--font-display);font-style:italic;font-size:19px;color:#f0c8b2}
+#welcome-gate .welcome-rule{display:flex;align-items:center;gap:12px;justify-content:center;color:#d09a82;margin:15px auto}
+#welcome-gate .welcome-rule:before,#welcome-gate .welcome-rule:after{content:"";height:1px;width:72px;background:linear-gradient(90deg,transparent,#d09a82)}
+#welcome-gate .welcome-rule:after{transform:scaleX(-1)}
+#welcome-gate .welcome-details{display:grid;grid-template-columns:1fr 1px 1fr;gap:12px;align-items:center;margin:0 auto 14px;max-width:430px}
+#welcome-gate .welcome-detail{display:flex;flex-direction:column;gap:3px;font-size:12px;line-height:1.45;color:#ecd5d0}
+#welcome-gate .welcome-detail strong{font-family:var(--font-display);font-size:17px;line-height:1.2;color:#fff5ef;font-weight:600}
+#welcome-gate .welcome-label{font-size:9px;letter-spacing:.15em;color:#f0c8b2;font-weight:700;margin-bottom:3px}
+#welcome-gate .welcome-divider{height:70px;background:linear-gradient(transparent,#d09a82,transparent)}
+#welcome-gate .welcome-host{font-size:12px;color:#ecd5d0;margin:12px 0 16px}
+#welcome-gate .welcome-host strong{color:#f0c8b2}
+#welcome-gate #enter-invitation{border:1px solid #f0c8b2;background:linear-gradient(135deg,#e3b49f,#bd806d);color:#32101d;padding:14px 25px;min-height:50px;width:min(100%,300px);border-radius:2px;font:700 11px var(--font-body);letter-spacing:.09em;cursor:pointer;touch-action:manipulation}
 #welcome-gate #enter-invitation:focus-visible{outline:3px solid white;outline-offset:4px}
-#welcome-gate .welcome-hint{font-size:11px;color:#e9c9be;margin-top:14px}
+#welcome-gate .welcome-hint{font-size:10px;color:#e9c9be;margin-top:10px}
+@media(max-width:380px){#welcome-gate{padding:14px}#welcome-gate .welcome-card{padding:20px 14px}#welcome-gate .welcome-details{gap:7px}#welcome-gate .welcome-detail{font-size:10px}#welcome-gate .welcome-detail strong{font-size:15px}#welcome-gate .welcome-label{font-size:8px}}
 @media(prefers-reduced-motion:no-preference){#welcome-gate .welcome-card{animation:welcome-in .65s ease-out both}@keyframes welcome-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}}
 
 </style>
