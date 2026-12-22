@@ -145,7 +145,7 @@ button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
       <h1 class="name">Asif</h1>
       <p class="weds">weds</p>
       <p class="name" role="presentation">Mahek</p>
-      <p class="when">Sunday, 10 January 2027<span>12:30 pm , 1 Shaban Rajab 1448 Hijri</span></p>
+      <p class="when">Sunday, 10 January 2027<span>11:30 am , 1 Shaban Rajab 1448 Hijri</span></p>
     </div>
 
     <div class="count" id="count" aria-live="off">
@@ -202,7 +202,7 @@ button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
       <h3>Nikah and wedding ceremony</h3>
       <dl>
         <dt>Date</dt><dd>Sunday, 10 January 2027</dd>
-        <dt>Time</dt><dd>12:30 pm</dd>
+        <dt>Time</dt><dd>11:30 am</dd>
         <dt>Venue</dt><dd><strong>Bhagvati Lawns</strong><br>Kolhar–Bableshwar Road, Kolhar, Maharashtra</dd>
       </dl>
       <div class="acts">
@@ -245,6 +245,23 @@ button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
   <svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/><path d="M3 3l18 18"/></svg>
 </button>
 
+
+<script>
+(function () {
+  function startAtTop() {
+    if (location.hash) {
+      try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+    }
+    window.scrollTo(0, 0);
+  }
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  window.addEventListener("pageshow", function () {
+    requestAnimationFrame(function () { requestAnimationFrame(startAtTop); });
+  });
+  document.addEventListener("DOMContentLoaded", startAtTop, { once: true });
+})();
+</script>
+
 <script>
 (function(){
   "use strict";
@@ -276,6 +293,7 @@ button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
   var audio = byId("song");
   if (musicButton && audio){
     audio.loop = true;
+    audio.setAttribute("loop", "");
     audio.preload = "none";
     musicButton.addEventListener("click", function(){
       if (audio.paused){
