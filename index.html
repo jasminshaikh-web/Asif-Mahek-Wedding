@@ -1,5 +1,20 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,maximum-scale=5,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><title>Asif &amp; Mahek | Wedding Invitation</title><meta name="theme-color" content="#3d1020"></head><body>
 
+<div id="welcome-gate" role="dialog" aria-modal="true" aria-label="Welcome to the wedding invitation">
+  <div class="welcome-card">
+    <div class="welcome-ornament">✦</div>
+    <p class="welcome-bismillah" lang="ar" dir="rtl">بسم الله الرحمن الرحيم</p>
+    <p class="welcome-kicker">YOU ARE CORDIALLY INVITED TO</p>
+    <h1>Asif <span>&amp;</span> Mahek</h1>
+    <p class="welcome-date">10 January 2027</p>
+    <p class="welcome-note">Join us in celebrating a beautiful beginning</p>
+    <button id="enter-invitation" type="button">Enter Invitation <span aria-hidden="true"> ♫</span></button>
+    <p class="welcome-hint">Tap once to open the invitation with music</p>
+    <div class="welcome-ornament">✦</div>
+  </div>
+</div>
+
+
 <meta name="claude:search" content="A wedding invitation website for a Muslim Nikah and reception, in deep burgundy and rose gold with Islamic geometric details: star patterns, a mihrab arch, ornamental dividers and borders. Guests see a live countdown, family details, and tabbed event details with map and calendar links. A floating button plays or pauses a background love song. Also called a digital shaadi card or Nikah invitation page.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=Great+Vibes&family=Inter:wght@400;500;600&display=swap">
@@ -130,6 +145,21 @@ button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 .music[aria-pressed="true"]::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:1px solid var(--gold);opacity:.5;animation:pulse 2s ease-out infinite}
 @keyframes pulse{from{transform:scale(.9);opacity:.6}to{transform:scale(1.25);opacity:0}}
 @media (prefers-reduced-motion:reduce){.music[aria-pressed="true"]::after{animation:none}}
+
+#welcome-gate{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at top,#67233b 0%,#3d1020 58%,#230711 100%);color:#fdf5f1;text-align:center}
+#welcome-gate .welcome-card{width:min(100%,480px);padding:clamp(28px,7vw,54px) 22px;border:1px solid #d09a82;outline:1px solid rgba(240,200,178,.45);outline-offset:7px;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(0,0,0,.12));box-shadow:0 18px 60px rgba(0,0,0,.28)}
+#welcome-gate .welcome-ornament{color:#f0c8b2;font-size:22px;letter-spacing:.5em}
+#welcome-gate .welcome-bismillah{font-family:var(--font-ar);font-size:clamp(25px,7vw,34px);color:#f0c8b2;margin:20px 0}
+#welcome-gate .welcome-kicker{font-size:10px;letter-spacing:.24em;color:#f0c8b2}
+#welcome-gate h1{font-family:var(--font-display);font-size:clamp(48px,13vw,72px);font-weight:600;line-height:1.05;margin:16px 0;color:#fff5ef}
+#welcome-gate h1 span{color:#d09a82}
+#welcome-gate .welcome-date{font-family:var(--font-display);font-size:23px;color:#f0c8b2}
+#welcome-gate .welcome-note{font-size:13px;color:#ecd5d0;margin:12px 0 26px}
+#welcome-gate #enter-invitation{border:1px solid #f0c8b2;background:linear-gradient(135deg,#e3b49f,#bd806d);color:#32101d;padding:14px 28px;min-height:50px;border-radius:2px;font:600 13px var(--font-body);letter-spacing:.08em;cursor:pointer;touch-action:manipulation}
+#welcome-gate #enter-invitation:focus-visible{outline:3px solid white;outline-offset:4px}
+#welcome-gate .welcome-hint{font-size:11px;color:#e9c9be;margin-top:14px}
+@media(prefers-reduced-motion:no-preference){#welcome-gate .welcome-card{animation:welcome-in .65s ease-out both}@keyframes welcome-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}}
+
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="star" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="9" y="9" width="22" height="22"/><rect x="9" y="9" width="22" height="22" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="3"/></g></symbol></svg>
@@ -145,7 +175,7 @@ button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
       <h1 class="name">Asif</h1>
       <p class="weds">weds</p>
       <p class="name" role="presentation">Mahek</p>
-      <p class="when">Sunday, 10 January 2027<span>11:30 am , 1 Shaban Rajab 1448 Hijri</span></p>
+      <p class="when">Sunday, 10 January 2027<span>12:30 pm , 1 Shaban Rajab 1448 Hijri</span></p>
     </div>
 
     <div class="count" id="count" aria-live="off">
@@ -202,7 +232,7 @@ button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
       <h3>Nikah and wedding ceremony</h3>
       <dl>
         <dt>Date</dt><dd>Sunday, 10 January 2027</dd>
-        <dt>Time</dt><dd>11:30 am</dd>
+        <dt>Time</dt><dd>12:30 pm</dd>
         <dt>Venue</dt><dd><strong>Bhagvati Lawns</strong><br>Kolhar–Bableshwar Road, Kolhar, Maharashtra</dd>
       </dl>
       <div class="acts">
@@ -294,7 +324,7 @@ button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
   if (musicButton && audio){
     audio.loop = true;
     audio.setAttribute("loop", "");
-    audio.preload = "none";
+    audio.preload = "auto";
     musicButton.addEventListener("click", function(){
       if (audio.paused){
         var playPromise = audio.play();
@@ -328,6 +358,29 @@ button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
       musicButton.setAttribute("aria-pressed","true");
       musicButton.setAttribute("aria-label","Pause music");
     });
+  }
+
+  /* The Enter button is a direct user gesture: start music here for mobile Safari/Chrome. */
+  var welcomeGate = byId("welcome-gate");
+  var enterButton = byId("enter-invitation");
+  if (welcomeGate && enterButton && audio) {
+    enterButton.addEventListener("click", function () {
+      var playAttempt;
+      try {
+        audio.loop = true;
+        audio.currentTime = 0;
+        playAttempt = audio.play();
+      } catch (e) {}
+      welcomeGate.hidden = true;
+      welcomeGate.setAttribute("aria-hidden", "true");
+      window.scrollTo(0, 0);
+      if (playAttempt && typeof playAttempt.catch === "function") {
+        playAttempt.catch(function () {
+          /* Browser policy or device settings may still block sound; the floating music control remains available. */
+          if (musicButton) musicButton.setAttribute("aria-label", "Play music");
+        });
+      }
+    }, { once: true });
   }
 })();
 </script>
